@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="源文件">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="头文件">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="资源文件">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="源文件\App">
+      <UniqueIdentifier>{1C1C1C1C-1C1C-1C1C-1C1C-1C1C1C1C1C1C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\UI">
+      <UniqueIdentifier>{2C2C2C2C-2C2C-2C2C-2C2C-2C2C2C2C2C2C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\Analysis">
+      <UniqueIdentifier>{3C3C3C3C-3C3C-3C3C-3C3C-3C3C3C3C3C3C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\DataAcq">
+      <UniqueIdentifier>{4C4C4C4C-4C4C-4C4C-4C4C-4C4C4C4C4C4C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\Database">
+      <UniqueIdentifier>{5C5C5C5C-5C5C-5C5C-5C5C-5C5C5C5C5C5C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\App">
+      <UniqueIdentifier>{1D1D1D1D-1D1D-1D1D-1D1D-1D1D1D1D1D1D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\UI">
+      <UniqueIdentifier>{2D2D2D2D-2D2D-2D2D-2D2D-2D2D2D2D2D2D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\Analysis">
+      <UniqueIdentifier>{3D3D3D3D-3D3D-3D3D-3D3D-3D3D3D3D3D3D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\DataAcq">
+      <UniqueIdentifier>{4D4D4D4D-4D4D-4D4D-4D4D-4D4D4D4D4D4D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\Database">
+      <UniqueIdentifier>{5D5D5D5D-5D5D-5D5D-5D5D-5D5D5D5D5D5D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="源文件\SQLite">
+      <UniqueIdentifier>{6C6C6C6C-6C6C-6C6C-6C6C-6C6C6C6C6C6C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="头文件\SQLite">
+      <UniqueIdentifier>{6D6D6D6D-6D6D-6D6D-6D6D-6D6D6D6D6D6D}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\App\ChromStarApp.h">
+      <Filter>头文件\App</Filter>
+    </ClInclude>
+    <ClInclude Include="src\App\Resource.h">
+      <Filter>头文件\App</Filter>
+    </ClInclude>
+    <ClInclude Include="src\App\stdafx.h">
+      <Filter>头文件\App</Filter>
+    </ClInclude>
+    <ClInclude Include="src\App\targetver.h">
+      <Filter>头文件\App</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\MainFrm.h">
+      <Filter>头文件\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\ChildFrm.h">
+      <Filter>头文件\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\ChromDoc.h">
+      <Filter>头文件\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\ChromatogramView.h">
+      <Filter>头文件\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\OutputWnd.h">
+      <Filter>头文件\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\PropertiesWnd.h">
+      <Filter>头文件\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Analysis\ChromData.h">
+      <Filter>头文件\Analysis</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Analysis\PeakData.h">
+      <Filter>头文件\Analysis</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Analysis\BaselineDetector.h">
+      <Filter>头文件\Analysis</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Analysis\PeakDetector.h">
+      <Filter>头文件\Analysis</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Analysis\Integrator.h">
+      <Filter>头文件\Analysis</Filter>
+    </ClInclude>
+    <ClInclude Include="src\DataAcq\DataAcquisition.h">
+      <Filter>头文件\DataAcq</Filter>
+    </ClInclude>
+    <ClInclude Include="src\DataAcq\SimulatorAcquisition.h">
+      <Filter>头文件\DataAcq</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Database\DatabaseManager.h">
+      <Filter>头文件\Database</Filter>
+    </ClInclude>
+    <ClInclude Include="sqlite\sqlite3.h">
+      <Filter>头文件\SQLite</Filter>
+    </ClInclude>
+    <ClInclude Include="sqlite\sqlite3ext.h">
+      <Filter>头文件\SQLite</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\App\ChromStarApp.cpp">
+      <Filter>源文件\App</Filter>
+    </ClCompile>
+    <ClCompile Include="src\App\stdafx.cpp">
+      <Filter>源文件\App</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\MainFrm.cpp">
+      <Filter>源文件\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\ChildFrm.cpp">
+      <Filter>源文件\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\ChromDoc.cpp">
+      <Filter>源文件\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\ChromatogramView.cpp">
+      <Filter>源文件\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\OutputWnd.cpp">
+      <Filter>源文件\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\PropertiesWnd.cpp">
+      <Filter>源文件\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Analysis\ChromData.cpp">
+      <Filter>源文件\Analysis</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Analysis\BaselineDetector.cpp">
+      <Filter>源文件\Analysis</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Analysis\PeakDetector.cpp">
+      <Filter>源文件\Analysis</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Analysis\Integrator.cpp">
+      <Filter>源文件\Analysis</Filter>
+    </ClCompile>
+    <ClCompile Include="src\DataAcq\DataAcquisition.cpp">
+      <Filter>源文件\DataAcq</Filter>
+    </ClCompile>
+    <ClCompile Include="src\DataAcq\SimulatorAcquisition.cpp">
+      <Filter>源文件\DataAcq</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Database\DatabaseManager.cpp">
+      <Filter>源文件\Database</Filter>
+    </ClCompile>
+    <ClCompile Include="sqlite\sqlite3.c">
+      <Filter>源文件\SQLite</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="res\ChromStar.rc">
+      <Filter>资源文件</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="res\ChromStar.ico">
+      <Filter>资源文件</Filter>
+    </None>
+    <None Include="res\ChromStarDoc.ico">
+      <Filter>资源文件</Filter>
+    </None>
+    <None Include="res\Toolbar.bmp">
+      <Filter>资源文件</Filter>
+    </None>
+  </ItemGroup>
+</Project>
